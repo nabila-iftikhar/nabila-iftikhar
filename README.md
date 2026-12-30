@@ -44,12 +44,12 @@ I work with databases and data every day — designing MySQL databases, writing 
 
 | Project | What it shows | Tools |
 |---|---|---|
-| [Excel Sales Dashboard](https://github.com/nabila-iftikhar/excel-sales-dashboard) | Sales dashboard with pivot tables, SUMIFS/COUNTIFS, KPI cards and charts | Excel, CSV |
-| [Data Cleaning with SQL](https://github.com/nabila-iftikhar/data-cleaning-sql) | Cleaning messy records — duplicates, missing values, mixed date formats | MySQL, SQL |
-| [MySQL Student Database](https://github.com/nabila-iftikhar/mysql-student-database) | Relational schema design (students, courses, enrolments, results) + reporting queries, joins, GROUP BY, view | MySQL, SQL |
-| [HR & Payroll Database](https://github.com/nabila-iftikhar/hr-payroll-database) | Departments, employees, attendance and payroll with constraints, generated net salary, department cost reports | MySQL, SQL |
-| [E-commerce Data Analysis](https://github.com/nabila-iftikhar/ecommerce-data-analysis) | End-to-end case study: 520 sample orders, SQL KPIs, revenue by month/city/category, repeat customers, Excel dashboard, recommendations | MySQL, SQL, Excel |
-| 🎓 University | **HomEase** | Java Android service-management app with authentication, database integration and service booking | Java, Android, MySQL |
+| [Smart Sales Intelligence Dashboard](https://github.com/nabila-iftikhar/excel-sales-dashboard) | Sales intelligence dashboard with pivot tables, SUMIFS/COUNTIFS, executive KPI cards and trend charts | Excel, CSV |
+| [Customer Data Quality & Governance System](https://github.com/nabila-iftikhar/data-cleaning-sql) | Data governance: profiling and cleaning messy records — duplicates, missing values, mixed date formats, validation flags | MySQL, SQL |
+| [University Academic Records Management System](https://github.com/nabila-iftikhar/mysql-student-database) | Academic records platform: normalised schema (students, courses, enrolments, results) + institutional reporting queries, joins, GROUP BY, view | MySQL, SQL |
+| [Enterprise HR & Payroll Automation System](https://github.com/nabila-iftikhar/hr-payroll-database) | HR automation: departments, employees, attendance and payroll with constraints, automated net salary, department cost analytics | MySQL, SQL |
+| [E-commerce Revenue Intelligence & Customer Analytics](https://github.com/nabila-iftikhar/ecommerce-data-analysis) | Revenue intelligence case study: 520 sample orders, SQL KPIs, revenue by month/city/category, repeat-customer analytics, Excel dashboard, recommendations | MySQL, SQL, Excel |
+| 🎓 University | **HomEase — Smart Home Services Marketplace App** | Java Android home-services marketplace with authentication, database integration and smart service booking | Java, Android, MySQL |
 
 *Sample projects use practice/sample data created for learning and portfolio purposes.*
 
@@ -62,10 +62,10 @@ Professional interactive systems built on normalised MySQL designs — dashboard
 
 | System | Live Demo | Database Tables |
 |---|---|---|
-| 🎓 Learning Management System (EduCore LMS) | [Open Demo](https://nabila-iftikhar.github.io/showcase/lms/) | students, courses, enrollments, results |
-| 🏥 Hospital Management System (MediCare HMS) | [Open Demo](https://nabila-iftikhar.github.io/showcase/hospital/) | patients, doctors, appointments, billing |
-| 📚 Library Management System (LibraSys) | [Open Demo](https://nabila-iftikhar.github.io/showcase/library/) | books, members, loans, fines |
-| 📦 Inventory / ERP System (StockPro ERP) | [Open Demo](https://nabila-iftikhar.github.io/showcase/inventory/) | products, suppliers, orders, order_items |
+| 🎓 EduCore Smart Campus Learning Platform | [Open Demo](https://nabila-iftikhar.github.io/showcase/lms/) | students, courses, enrollments, results |
+| 🏥 MediCare Smart Healthcare Management Platform | [Open Demo](https://nabila-iftikhar.github.io/showcase/hospital/) | patients, doctors, appointments, billing |
+| 📚 LibraSys Digital Library & Circulation Platform | [Open Demo](https://nabila-iftikhar.github.io/showcase/library/) | books, members, loans, fines |
+| 📦 StockPro Enterprise Inventory & Supply Chain Platform | [Open Demo](https://nabila-iftikhar.github.io/showcase/inventory/) | products, suppliers, orders, order_items |
 
 ## 💼 Experience
 
