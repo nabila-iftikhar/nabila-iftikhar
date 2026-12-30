@@ -42,13 +42,13 @@ I work with databases and data every day — designing MySQL databases, writing 
 
 ## 📌 Featured Projects
 
-| Level | Project | What it shows | Tools |
-|---|---|---|---|
-| Project | [Excel Sales Dashboard](projects/excel-sales-dashboard/) | Sales dashboard with pivot tables, SUMIFS/COUNTIFS, KPI cards and charts | Excel, CSV |
-| Project | [Data Cleaning with SQL](projects/data-cleaning-sql/) | Cleaning messy records — duplicates, missing values, mixed date formats | MySQL, SQL |
-| Project | [MySQL Student Database](projects/mysql-student-database/) | Relational schema design (students, courses, enrolments, results) + reporting queries, joins, GROUP BY, view | MySQL, SQL |
-| Project | [HR & Payroll Database](projects/hr-payroll-database/) | Departments, employees, attendance and payroll with constraints, generated net salary, department cost reports | MySQL, SQL |
-| Project | [E-commerce Data Analysis](projects/ecommerce-data-analysis/) | End-to-end case study: 520 sample orders, SQL KPIs, revenue by month/city/category, repeat customers, Excel dashboard, recommendations | MySQL, SQL, Excel |
+| Project | What it shows | Tools |
+|---|---|---|
+| [Excel Sales Dashboard](https://github.com/nabila-iftikhar/excel-sales-dashboard) | Sales dashboard with pivot tables, SUMIFS/COUNTIFS, KPI cards and charts | Excel, CSV |
+| [Data Cleaning with SQL](https://github.com/nabila-iftikhar/data-cleaning-sql) | Cleaning messy records — duplicates, missing values, mixed date formats | MySQL, SQL |
+| [MySQL Student Database](https://github.com/nabila-iftikhar/mysql-student-database) | Relational schema design (students, courses, enrolments, results) + reporting queries, joins, GROUP BY, view | MySQL, SQL |
+| [HR & Payroll Database](https://github.com/nabila-iftikhar/hr-payroll-database) | Departments, employees, attendance and payroll with constraints, generated net salary, department cost reports | MySQL, SQL |
+| [E-commerce Data Analysis](https://github.com/nabila-iftikhar/ecommerce-data-analysis) | End-to-end case study: 520 sample orders, SQL KPIs, revenue by month/city/category, repeat customers, Excel dashboard, recommendations | MySQL, SQL, Excel |
 | 🎓 University | **HomEase** | Java Android service-management app with authentication, database integration and service booking | Java, Android, MySQL |
 
 *Sample projects use practice/sample data created for learning and portfolio purposes.*
