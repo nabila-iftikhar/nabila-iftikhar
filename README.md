@@ -2,7 +2,7 @@
 
 ### IT Professional | Data Analyst • Database • Web Developer • App Developer
 
-📍 Lahore, Pakistan · 🎓 BS Information Technology · 💼 Lab Instructor (Database Systems)
+📍 Lahore, Pakistan · 🎓 BS Information Technology · 💼 Lab Instructor (Database Systems) · 🏅 Certified in Web Development
 
 I work with databases and data every day — designing MySQL databases, writing SQL queries, cleaning and checking data for accuracy, and building reports in Excel. As a Lab Instructor, I teach Database Systems and Programming labs, which keeps my SQL and database-design fundamentals sharp and practical.
 
@@ -14,6 +14,7 @@ I work with databases and data every day — designing MySQL databases, writing 
 - **SQL querying** — joins, grouping, aggregation, subqueries, views for reporting
 - **Data analysis & reporting** — Excel dashboards, pivot tables, SUMIFS/COUNTIFS reporting
 - **Data quality** — cleaning messy data, removing duplicates, checking totals and accuracy
+- **Web development (certified)** — responsive, attractive websites with HTML5, CSS3, JavaScript and Bootstrap
 - **Teaching & documentation** — lab manuals, practical sheets, explaining concepts simply
 
 ## 🛠️ Skills
@@ -33,6 +34,7 @@ I work with databases and data every day — designing MySQL databases, writing 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 
 **Also:** Networking (DNS, DHCP, TCP/IP, Active Directory) · AWS basics
 
@@ -80,7 +82,13 @@ Professional interactive systems built on normalised MySQL designs — dashboard
 
 ## 🎓 Education
 
-**BS Information Technology** — Lahore Garrison University
+**BS Information Technology** — Lahore Garrison University · Completed 2025
+
+## 🏅 Certification
+
+![Certified in Web Development](https://img.shields.io/badge/Certified-Web_Development-0fb5ae?style=for-the-badge&logo=html5&logoColor=white)
+
+**Certified in Web Development** — building modern, responsive and attractive websites with **HTML5 · CSS3 · JavaScript · Bootstrap**, as shown in my live showcase websites above.
 
 ---
 
