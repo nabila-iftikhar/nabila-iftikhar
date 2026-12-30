@@ -1,6 +1,6 @@
 # Hi, I'm Nabila Iftikhar 👋
 
-### Database & Data Analyst | MySQL • SQL • Excel | Building data projects from entry level to advanced
+### IT Professional | Data Analyst • Database • Web Developer • App Developer
 
 📍 Lahore, Pakistan · 🎓 BS Information Technology · 💼 Lab Instructor (Database Systems)
 
@@ -40,20 +40,32 @@ I work with databases and data every day — designing MySQL databases, writing 
 
 ---
 
-## 📌 Featured Projects — 5-Project Ladder (Entry Level → Advanced)
+## 📌 Featured Projects
 
 | Level | Project | What it shows | Tools |
 |---|---|---|---|
-| 🟢 Level 1 · Entry | [Excel Sales Dashboard](projects/excel-sales-dashboard/) | Sales dashboard with pivot tables, SUMIFS/COUNTIFS, KPI cards and charts | Excel, CSV |
-| 🟢 Level 2 · Entry-Intermediate | [Data Cleaning with SQL](projects/data-cleaning-sql/) | Cleaning messy records — duplicates, missing values, mixed date formats | MySQL, SQL |
-| 🟡 Level 3 · Intermediate | [MySQL Student Database](projects/mysql-student-database/) | Relational schema design (students, courses, enrolments, results) + reporting queries, joins, GROUP BY, view | MySQL, SQL |
-| 🟠 Level 4 · Intermediate-Advanced | [HR & Payroll Database](projects/hr-payroll-database/) | Departments, employees, attendance and payroll with constraints, generated net salary, department cost reports | MySQL, SQL |
-| 🔴 Level 5 · Advanced | [E-commerce Data Analysis](projects/ecommerce-data-analysis/) | End-to-end case study: 520 sample orders, SQL KPIs, revenue by month/city/category, repeat customers, Excel dashboard, recommendations | MySQL, SQL, Excel |
+| Project | [Excel Sales Dashboard](projects/excel-sales-dashboard/) | Sales dashboard with pivot tables, SUMIFS/COUNTIFS, KPI cards and charts | Excel, CSV |
+| Project | [Data Cleaning with SQL](projects/data-cleaning-sql/) | Cleaning messy records — duplicates, missing values, mixed date formats | MySQL, SQL |
+| Project | [MySQL Student Database](projects/mysql-student-database/) | Relational schema design (students, courses, enrolments, results) + reporting queries, joins, GROUP BY, view | MySQL, SQL |
+| Project | [HR & Payroll Database](projects/hr-payroll-database/) | Departments, employees, attendance and payroll with constraints, generated net salary, department cost reports | MySQL, SQL |
+| Project | [E-commerce Data Analysis](projects/ecommerce-data-analysis/) | End-to-end case study: 520 sample orders, SQL KPIs, revenue by month/city/category, repeat customers, Excel dashboard, recommendations | MySQL, SQL, Excel |
 | 🎓 University | **HomEase** | Java Android service-management app with authentication, database integration and service booking | Java, Android, MySQL |
 
 *Sample projects use practice/sample data created for learning and portfolio purposes.*
 
 ---
+
+
+## 🌐 Database Showcase Websites (Live Demos)
+
+Market-level interactive systems built on normalised MySQL designs — dashboards, CRUD, charts, ER diagrams and SQL:
+
+| System | Live Demo | Database Tables |
+|---|---|---|
+| 🎓 Learning Management System (EduCore LMS) | [Open Demo](https://nabila-iftikhar.github.io/showcase/lms/) | students, courses, enrollments, results |
+| 🏥 Hospital Management System (MediCare HMS) | [Open Demo](https://nabila-iftikhar.github.io/showcase/hospital/) | patients, doctors, appointments, billing |
+| 📚 Library Management System (LibraSys) | [Open Demo](https://nabila-iftikhar.github.io/showcase/library/) | books, members, loans, fines |
+| 📦 Inventory / ERP System (StockPro ERP) | [Open Demo](https://nabila-iftikhar.github.io/showcase/inventory/) | products, suppliers, orders, order_items |
 
 ## 💼 Experience
 
