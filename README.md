@@ -92,7 +92,7 @@ Professional interactive systems built on normalised MySQL designs — dashboard
 
 ![Certified in Web Development](https://img.shields.io/badge/Certified-Web_Development-0fb5ae?style=for-the-badge&logo=html5&logoColor=white)
 
-**Certified in Web Development** — building modern, responsive and attractive websites with **HTML5 · CSS3 · JavaScript · Bootstrap**, as shown in my live showcase websites above.
+**Become A Certified Web Developer From Scratch** — Eduonix Learning Solutions, April 2024 ([View Certificate](https://www.eduonix.com/certificate/3e91ef27e8)). Building modern, responsive and attractive websites with **HTML5 · CSS3 · JavaScript · Bootstrap**, as shown in my live showcase websites above.
 
 ---
 
