@@ -1,6 +1,6 @@
 # Hi, I'm Nabila Iftikhar 👋
 
-### Database & Data Analyst | Lab Instructor
+### Database & Data Analyst | MySQL • SQL • Excel | Building data projects from entry level to advanced
 
 📍 Lahore, Pakistan · 🎓 BS Information Technology · 💼 Lab Instructor (Database Systems)
 
@@ -34,20 +34,22 @@ I work with databases and data every day — designing MySQL databases, writing 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-**Also:** Networking (DNS, DHCP, TCP/IP, Active Directory) · AWS basics · Manual software testing / SQE
+**Also:** Networking (DNS, DHCP, TCP/IP, Active Directory) · AWS basics
 
 **Currently learning (goals, not yet core skills):** Python for data analysis · Power BI dashboards
 
 ---
 
-## 📌 Featured Projects
+## 📌 Featured Projects — 5-Project Ladder (Entry Level → Advanced)
 
-| Project | What it shows | Tools |
-|---|---|---|
-| [MySQL Student Database](projects/mysql-student-database/) | Relational schema design (students, courses, enrolments, results) + reporting queries with joins and GROUP BY | MySQL, SQL |
-| [Excel Sales Dashboard](projects/excel-sales-dashboard/) | Sales reporting dashboard built with pivot tables, SUMIFS/COUNTIFS and charts | Excel, CSV |
-| [Data Cleaning with SQL](projects/data-cleaning-sql/) | Cleaning messy records — duplicates, missing values, inconsistent formats | MySQL, SQL |
-| **HomEase** | Java Android service-management app with authentication, database integration and service booking (university project) | Java, Android, MySQL |
+| Level | Project | What it shows | Tools |
+|---|---|---|---|
+| 🟢 Level 1 · Entry | [Excel Sales Dashboard](projects/excel-sales-dashboard/) | Sales dashboard with pivot tables, SUMIFS/COUNTIFS, KPI cards and charts | Excel, CSV |
+| 🟢 Level 2 · Entry-Intermediate | [Data Cleaning with SQL](projects/data-cleaning-sql/) | Cleaning messy records — duplicates, missing values, mixed date formats | MySQL, SQL |
+| 🟡 Level 3 · Intermediate | [MySQL Student Database](projects/mysql-student-database/) | Relational schema design (students, courses, enrolments, results) + reporting queries, joins, GROUP BY, view | MySQL, SQL |
+| 🟠 Level 4 · Intermediate-Advanced | [HR & Payroll Database](projects/hr-payroll-database/) | Departments, employees, attendance and payroll with constraints, generated net salary, department cost reports | MySQL, SQL |
+| 🔴 Level 5 · Advanced | [E-commerce Data Analysis](projects/ecommerce-data-analysis/) | End-to-end case study: 520 sample orders, SQL KPIs, revenue by month/city/category, repeat customers, Excel dashboard, recommendations | MySQL, SQL, Excel |
+| 🎓 University | **HomEase** | Java Android service-management app with authentication, database integration and service booking | Java, Android, MySQL |
 
 *Sample projects use practice/sample data created for learning and portfolio purposes.*
 
@@ -57,8 +59,6 @@ I work with databases and data every day — designing MySQL databases, writing 
 
 - **Lab Instructor — University of South Asia, Lahore** (2025–present)
   Database Systems, Programming and IT labs; student practical guidance; lab manuals and assessment material.
-- **SQE Intern — Big Brains**
-  Software quality engineering internship: manual testing, test cases, bug reporting.
 - **IT Consultant — Redwood Information & Technology, Lahore** (2025, 4 months)
   Web development and client reporting with Excel and Office 365.
 - **Intern — Muslim Commercial Bank (MCB), Lahore** (2024)
@@ -68,8 +68,7 @@ I work with databases and data every day — designing MySQL databases, writing 
 
 ## 🎓 Education
 
-**BS Information Technology** — Lahore Garrison University (2021–March 2025)
-1st Division · CGPA 3.49 / 4.0
+**BS Information Technology** — Lahore Garrison University
 
 ---
 
@@ -79,4 +78,4 @@ I work with databases and data every day — designing MySQL databases, writing 
 - Email: nabilaiftikhar200@gmail.com
 - Location: Lahore, Pakistan (open to remote roles)
 
-⭐ *Open to Database, Data Analyst, Lab Instructor and QA roles — in-person in Lahore or remote.*
+⭐ *Open to Database, Data Analyst and Lab Instructor roles — in-person in Lahore or remote.*
