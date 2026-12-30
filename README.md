@@ -58,7 +58,7 @@ I work with databases and data every day — designing MySQL databases, writing 
 
 ## 🌐 Database Showcase Websites (Live Demos)
 
-Market-level interactive systems built on normalised MySQL designs — dashboards, CRUD, charts, ER diagrams and SQL:
+Professional interactive systems built on normalised MySQL designs — dashboards, CRUD, charts, ER diagrams and SQL:
 
 | System | Live Demo | Database Tables |
 |---|---|---|
