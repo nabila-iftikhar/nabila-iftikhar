@@ -51,7 +51,7 @@ I work with databases and data every day — designing MySQL databases, writing 
 | [University Academic Records Management System](https://github.com/nabila-iftikhar/mysql-student-database) | Academic records platform: normalised schema (students, courses, enrolments, results) + institutional reporting queries, joins, GROUP BY, view | MySQL, SQL |
 | [Enterprise HR & Payroll Automation System](https://github.com/nabila-iftikhar/hr-payroll-database) | HR automation: departments, employees, attendance and payroll with constraints, automated net salary, department cost analytics | MySQL, SQL |
 | [E-commerce Revenue Intelligence & Customer Analytics](https://github.com/nabila-iftikhar/ecommerce-data-analysis) | Revenue intelligence case study: 520 sample orders, SQL KPIs, revenue by month/city/category, repeat-customer analytics, Excel dashboard, recommendations | MySQL, SQL, Excel |
-| 🎓 University | **HomEase — Smart Home Services Marketplace App** | Java Android home-services marketplace with authentication, database integration and smart service booking | Java, Android, MySQL |
+| 🎓 University | [**HomEase — Smart Home Services Marketplace App**](https://nabila-iftikhar.github.io/showcase/homease/) | Java Android home-services marketplace with authentication, database integration and smart service booking — [live app demo](https://nabila-iftikhar.github.io/showcase/homease/) | Java, Android, MySQL |
 
 *Sample projects use practice/sample data created for learning and portfolio purposes.*
 
@@ -68,6 +68,10 @@ Professional interactive systems built on normalised MySQL designs — dashboard
 | 🏥 MediCare Smart Healthcare Management Platform | [Open Demo](https://nabila-iftikhar.github.io/showcase/hospital/) | patients, doctors, appointments, billing |
 | 📚 LibraSys Digital Library & Circulation Platform | [Open Demo](https://nabila-iftikhar.github.io/showcase/library/) | books, members, loans, fines |
 | 📦 StockPro Enterprise Inventory & Supply Chain Platform | [Open Demo](https://nabila-iftikhar.github.io/showcase/inventory/) | products, suppliers, orders, order_items |
+| 🛍️ ShopSphere — Smart E-commerce Store | [Open Website](https://nabila-iftikhar.github.io/showcase/ecommerce/) | products, cart, orders |
+| 🍽️ DineDelight — Restaurant & Food Ordering | [Open Website](https://nabila-iftikhar.github.io/showcase/restaurant/) | menu, orders, reservations |
+| 🏠 EstatePro — Real Estate Platform | [Open Website](https://nabila-iftikhar.github.io/showcase/realestate/) | properties, visits, mortgage |
+| ✈️ TravelGo — Travel & Tour Booking | [Open Website](https://nabila-iftikhar.github.io/showcase/travel/) | destinations, packages, bookings |
 
 ## 💼 Experience
 
